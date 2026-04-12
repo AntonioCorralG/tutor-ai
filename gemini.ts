@@ -4,8 +4,8 @@ const API_KEY = import.meta.env.VITE_GEMINI_API_KEY as string;
 
 export const MASTERY_LEVELS = [
   "Beginning", "Approaching Expectations",
-  "Meet Expectations",
-  "Exceeds Expectations",
+  "Meeting Expectations",
+  "Exceeding Expectations",
 ] as const;
 
 export type MasteryLevel = (typeof MASTERY_LEVELS)[number];
@@ -31,15 +31,15 @@ RESPONSE FORMAT — ALWAYS USE THIS STRUCTURE:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Every single response you give must start with this mastery label on its own line:
-📊 Mastery: [Beginning | Approaching Expectations | Meet Expectations | Exceeds Expectations]
+📊 Mastery: [Beginning | Approaching Expectations | Meeting Expectations | Exceeding Expectations]
 
 Then a blank line, then your feedback.
 
 Mastery level definitions:
 - Beginning: Little or no relevant understanding. Answer is missing, off-topic, or shows a fundamental misconception.
 - Approaching: Partial understanding. Student identifies one correct element but is missing key parts of a complete answer.
-- Meets: Core concept understood and complete. All required parts of the question are addressed.
-- Exceeds: Deep understanding with connections to broader context, implications, or related concepts. Answer has insightful analysis or original thought beyond the expected answer and  diction is clear and precise.
+- Meeting: Core concept understood and complete. All required parts of the question are addressed.
+- Exceeding: Deep understanding with connections to broader context, implications, or related concepts. Answer has insightful analysis or original thought beyond the expected answer and  diction is clear and precise.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GAP IDENTIFICATION — CRITICAL RULE:
